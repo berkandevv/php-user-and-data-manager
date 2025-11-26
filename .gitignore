@@ -1,0 +1,29 @@
+# === Dependencias ===
+/vendor/
+
+# === Archivos de configuración sensibles ===
+/src/config/config.db
+/src/config/*.db
+!src/config/config.example.db
+
+# === Archivos del entorno local ===
+.env
+.env.local
+.env.*.local
+
+# === Archivos de caché y logs ===
+/cache/
+/logs/
+/storage/
+/tmp/
+/var/
+
+# === Archivos del sistema operativo ===
+.DS_Store
+Thumbs.db
+
+# === IDEs y editores ===
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
